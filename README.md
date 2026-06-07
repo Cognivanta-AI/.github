@@ -124,3 +124,8 @@ The goal is not technology for its own sake, but the creation of practical syste
 ## Focus
 
 Operational Intelligence • AI-Assisted Automation • Telecom Operations • Observability • Workflow Orchestration • Infrastructure Automation • Autonomous Systems • Reliability • Analytics • Execution Systems
+
+
+## Engineering baseline
+
+- [Cognivanta engineering baseline](docs/engineering-baseline.md)
